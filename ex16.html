@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transition Practice</title>
+    <style>
+        .square {
+            width: 100px;
+            height: 100px;
+            background-color: pink;
+            margin: 30px;
+            font-size: 24px;
+            padding: 10px;
+
+            transition: all 1s ease;
+        }
+
+        .square-1:hover {
+            width: 400px;
+        }
+
+        .square-2:hover {
+            width: 200px;
+            height: 200px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="square square-1">1</div>
+
+    <div class="square square-2">2</div>
+
+</body>
+
+</html>
